@@ -3,6 +3,8 @@ Canard70 is my custom 70-key keybard in a 65% form factor! It features hotswappa
 
 I created it because I was done with my current clicky keyboard and wanted something with a split spacebar inspired by split ergo keyboards.
 
+## ![FIRMWARE in THIS REPO](https://github.com/Aahan-1105/zmk-config-canard)
+
 ## Features:
 - Wireless
 - Month+ Battery Life
