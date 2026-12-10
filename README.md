@@ -14,6 +14,12 @@ I created it because I was done with my current clicky keyboard and wanted somet
 - PCB mounted stabilizers
 - Minimalist design!
 
+Canard uses a Nice!nano with a 110 maH battery for weeks-long battery life. It uses a slightly complex matrix to have all the keys work with just the pins on the nice!nano, and has some key personalizations like the split spacebar and extra keys, all in a ~65% footprint. It is otherwise a fairly standard wireless keyboard!
+
+Check out my other keyboard:
+![Venturi48}(https://github.com/Aahan-1105/Venturi48)
+
+
 ## Images:
 ### Schematic Design:
 <img width="936" height="516" alt="SCR-20261106-rbag" src="https://github.com/user-attachments/assets/348ef4b2-8dbd-481d-9a59-702b65cfd770" />
